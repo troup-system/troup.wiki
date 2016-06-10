@@ -68,5 +68,6 @@ Then we run the third node (node-C):
 python -m troup --node node-C --port 7002 --neighbours node-B:ws://localhost:7001
 ```
 
-After a while, all of the nodes will know of each other (node-A will tell that node-B and node-C have joined, node-B will tell that node-C has joined and already knows about A, and node-C will tell that it learned about node-A).
+After a while, all of the nodes will know of each other (node-A will tell that node-B and node-C have joined, node-B will tell that node-C has joined and already knows about A, and node-C will tell that it learned about node-A):
+![Nodes Synchonizing](https://raw.githubusercontent.com/wiki/troup-system/troup/images/troup-nodes-sync.png)
 
