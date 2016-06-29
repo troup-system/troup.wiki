@@ -1,3 +1,0 @@
-# Troup System
-
-# Troup Client
